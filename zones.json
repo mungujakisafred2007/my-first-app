@@ -1,6 +1,0 @@
-{
-  "XAUUSD": [
-    {"direction": "BUY", "low": 2650, "high": 2660, "tp": 2680, "sl": 2640, "type": "demand", "timeframe": "1H"},
-    {"direction": "SELL", "low": 2700, "high": 2710, "tp": 2680, "sl": 2720, "type": "supply", "timeframe": "1H"}
-  ]
-}
